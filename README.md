@@ -54,9 +54,11 @@ Revenue = Units Sold x Price. The total matches across Excel, SQL, and Power BI.
 
 ```
 01_Raw_Data/        original dataset (not modified)
+02_Cleaned_Data/    data cleaning notes
 03_Excel_Work/      Excel workbook (revenue column, PivotTable, chart)
 04_SQL/             SQL scripts (database, table, import, analysis queries)
 05_PowerBI/         Power BI report (.pbix)
+06_Documentation/   data dictionary
 07_Screenshots/     dashboard image
 ```
 
