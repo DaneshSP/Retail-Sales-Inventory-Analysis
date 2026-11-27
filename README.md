@@ -1,6 +1,6 @@
 # Retail Sales & Inventory Analysis
 
-End-to-end analysis of retail sales and inventory data using **MySQL, Power Query, and Power BI** to evaluate product performance, stock levels, and sales trends across stores and regions.
+End-to-end analysis of retail sales and inventory data using **Excel, Power Query, MySQL, and Power BI** to evaluate product performance, stock levels, and sales trends across stores and regions.
 
 ## Dashboard
 
@@ -15,8 +15,9 @@ End-to-end analysis of retail sales and inventory data using **MySQL, Power Quer
 
 ## Tools
 
-- **MySQL 8.0:** database, table creation, data import, analysis queries
+- **Excel:** revenue calculation, PivotTable, and category revenue chart
 - **Power Query (Power BI):** data loading and data type validation
+- **MySQL 8.0:** database, table creation, data import, analysis queries
 - **Power BI:** KPIs, visuals, slicers, and dashboard design
 
 ## Business Questions
@@ -37,6 +38,8 @@ End-to-end analysis of retail sales and inventory data using **MySQL, Power Quer
 | Low-Stock Records (inventory < 100) | 8,036 |
 | Overstock Records (inventory > 400) | 16,147 |
 
+Revenue = Units Sold x Price. The total matches across Excel, SQL, and Power BI.
+
 ## Key Findings
 
 - **Category:** Furniture has the highest revenue (111.5M), but all five categories are within about 3% of each other.
@@ -51,6 +54,7 @@ End-to-end analysis of retail sales and inventory data using **MySQL, Power Quer
 
 ```
 01_Raw_Data/        original dataset (not modified)
+03_Excel_Work/      Excel workbook (revenue column, PivotTable, chart)
 04_SQL/             SQL scripts (database, table, import, analysis queries)
 05_PowerBI/         Power BI report (.pbix)
 07_Screenshots/     dashboard image
